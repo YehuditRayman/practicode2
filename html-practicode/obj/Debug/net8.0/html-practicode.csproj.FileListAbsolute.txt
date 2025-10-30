@@ -1,0 +1,16 @@
+C:\Users\user1\Desktop\תכנותתתת\פרקטיקוד\פרויקט2\html-practicode\bin\Debug\net8.0\html-practicode.exe
+C:\Users\user1\Desktop\תכנותתתת\פרקטיקוד\פרויקט2\html-practicode\bin\Debug\net8.0\html-practicode.deps.json
+C:\Users\user1\Desktop\תכנותתתת\פרקטיקוד\פרויקט2\html-practicode\bin\Debug\net8.0\html-practicode.runtimeconfig.json
+C:\Users\user1\Desktop\תכנותתתת\פרקטיקוד\פרויקט2\html-practicode\bin\Debug\net8.0\html-practicode.dll
+C:\Users\user1\Desktop\תכנותתתת\פרקטיקוד\פרויקט2\html-practicode\bin\Debug\net8.0\html-practicode.pdb
+C:\Users\user1\Desktop\תכנותתתת\פרקטיקוד\פרויקט2\html-practicode\obj\Debug\net8.0\html-practicode.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\user1\Desktop\תכנותתתת\פרקטיקוד\פרויקט2\html-practicode\obj\Debug\net8.0\html-practicode.AssemblyInfoInputs.cache
+C:\Users\user1\Desktop\תכנותתתת\פרקטיקוד\פרויקט2\html-practicode\obj\Debug\net8.0\html-practicode.AssemblyInfo.cs
+C:\Users\user1\Desktop\תכנותתתת\פרקטיקוד\פרויקט2\html-practicode\obj\Debug\net8.0\html-practicode.csproj.CoreCompileInputs.cache
+C:\Users\user1\Desktop\תכנותתתת\פרקטיקוד\פרויקט2\html-practicode\obj\Debug\net8.0\html-practicode.dll
+C:\Users\user1\Desktop\תכנותתתת\פרקטיקוד\פרויקט2\html-practicode\obj\Debug\net8.0\refint\html-practicode.dll
+C:\Users\user1\Desktop\תכנותתתת\פרקטיקוד\פרויקט2\html-practicode\obj\Debug\net8.0\html-practicode.pdb
+C:\Users\user1\Desktop\תכנותתתת\פרקטיקוד\פרויקט2\html-practicode\obj\Debug\net8.0\html-practicode.genruntimeconfig.cache
+C:\Users\user1\Desktop\תכנותתתת\פרקטיקוד\פרויקט2\html-practicode\obj\Debug\net8.0\ref\html-practicode.dll
+C:\Users\user1\Desktop\תכנותתתת\פרקטיקוד\פרויקט2\html-practicode\bin\Debug\net8.0\HtmlTags.json
+C:\Users\user1\Desktop\תכנותתתת\פרקטיקוד\פרויקט2\html-practicode\bin\Debug\net8.0\HtmlVoidTags.json
